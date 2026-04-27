@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PowerFit Gym</title>
-
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
 
 <style>
@@ -25,34 +24,15 @@ header{
 height:100vh;
 background:url("https://images.unsplash.com/photo-1583454110551-21f2fa2afe61") center/cover;
 display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
-position:relative;
 }
-
-header::before{
-content:"";
-position:absolute;
-top:0;left:0;
-width:100%;height:100%;
-background:rgba(0,0,0,0.6);
-}
-
-header *{position:relative;z-index:2}
-
 header h1{font-size:70px;font-weight:800}
-header p{margin:20px 0;font-size:22px;color:#ff3c00;font-weight:600}
-
-.btn{
-background:#ff3c00;padding:15px 35px;border-radius:30px;
-color:white;text-decoration:none;display:inline-block;
-transition:0.3s
-}
-.btn:hover{transform:scale(1.05)}
+header p{margin:20px 0;font-size:22px}
+.btn{background:#ff3c00;padding:15px 35px;border-radius:30px;color:white;text-decoration:none}
 
 /* SECTIONS */
 section{padding:90px 10%;text-align:center}
 h2{font-size:40px;margin-bottom:40px}
 
-/* CARDS */
 .cards,.plans,.trainers,.gallery,.testimonials{
 display:flex;flex-wrap:wrap;gap:25px;justify-content:center}
 
@@ -61,53 +41,15 @@ background:#111;padding:30px;border-radius:15px;width:280px;
 transition:0.3s}
 .card:hover,.plan:hover{transform:translateY(-10px)}
 
-/* TRAINERS */
-.trainer{
-background:#111;
-padding:20px;
-border-radius:15px;
-width:250px;
-transition:0.3s;
-}
-.trainer:hover{transform:translateY(-10px)}
-.trainer img{width:100%;border-radius:15px}
-.badge{
-display:inline-block;
-margin-top:10px;
-padding:5px 10px;
-background:#ff3c00;
-border-radius:20px;
-font-size:12px;
-}
+.gallery img{width:300px;border-radius:15px}
+.trainer img{width:250px;border-radius:15px}
+footer{background:#111;padding:40px;text-align:center}
 
-/* GALLERY */
-.gallery img{width:300px;border-radius:15px;transition:0.3s}
-.gallery img:hover{transform:scale(1.05)}
-
-/* FORM */
-form{
-margin-top:30px;
-display:flex;
-flex-direction:column;
-gap:15px;
-align-items:center;
-}
-input{
-padding:12px;
-width:250px;
-border:none;
-border-radius:10px;
-outline:none;
-}
-
-/* WHATSAPP */
+/* WhatsApp button */
 .whatsapp{
 position:fixed;bottom:20px;right:20px;
 background:#25D366;padding:15px 22px;border-radius:50px;
-color:white;text-decoration:none;font-weight:bold
-}
-
-footer{background:#111;padding:40px;text-align:center}
+color:white;text-decoration:none;font-weight:bold}
 </style>
 </head>
 
@@ -119,27 +61,20 @@ footer{background:#111;padding:40px;text-align:center}
 <a href="#about">About</a>
 <a href="#services">Services</a>
 <a href="#plans">Plans</a>
+<a href="#gallery">Gallery</a>
 <a href="#contact">Contact</a>
 </div>
 </nav>
 
 <header>
 <h1>Transform Your Body</h1>
-<p>🔥 FREE 1 DAY TRIAL AVAILABLE TODAY 🔥</p>
-<a href="https://wa.me/916309441876" class="btn">Join on WhatsApp</a>
+<p>Stronger Everyday • Healthier Forever</p>
+<a href="https://wa.me/916309441976" class="btn">Join on WhatsApp</a>
 </header>
 
 <section id="about">
 <h2>About Our Gym</h2>
-<p>We provide world-class equipment and expert trainers to help you achieve your fitness goals faster and safer.</p>
-
-<!-- LEAD FORM -->
-<form onsubmit="sendToWhatsApp(); return false;">
-<h3>Get Free Trial Pass</h3>
-<input type="text" id="name" placeholder="Your Name" required>
-<input type="tel" id="phone" placeholder="Phone Number" required>
-<button class="btn" type="submit">Get Call Back</button>
-</form>
+<p>We provide world-class equipment and expert trainers to help you achieve your fitness goals.</p>
 </section>
 
 <section id="services">
@@ -160,56 +95,55 @@ footer{background:#111;padding:40px;text-align:center}
 </div>
 </section>
 
-<section>
+<section id="trainers">
 <h2>Meet Our Trainers</h2>
 <div class="trainers">
-
 <div class="trainer">
 <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1">
-<p>Rahul Sharma</p>
-<div class="badge">Strength Coach • 5+ Years</div>
+<p>Rahul Sharma – Strength Coach</p>
 </div>
-
 <div class="trainer">
 <img src="https://i.pinimg.com/originals/f6/eb/00/f6eb00a66abc2730832553f8a57f3696.png">
-<p>Arjun Verma</p>
-<div class="badge">Fat Loss Expert</div>
+<p>Arjun Verma – Fitness Trainer</p>
 </div>
-
 <div class="trainer">
 <img src="https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3">
-<p>Ravi Kapoor</p>
-<div class="badge">Yoga Specialist</div>
+<p>Ravi Kapoor – Yoga Expert</p>
 </div>
-
 </div>
 </section>
 
-<section id="contact">
+<section id="gallery">
+<h2>Gym Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e">
+<img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b">
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61">
+<img src="https://th.bing.com/th/id/OIP.b3ggclKqEU-oa6NNiTeiJAHaE7?w=272&h=181&c=7&r=0&o=7&pid=1.7&rm=3">
+<img src="https://tse1.mm.bing.net/th/id/OIP.t59URm8n_4c_hQ68PdYQaAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+<img src="https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg?cs=srgb&dl=pexels-victor-freitas-841130.jpg&fm=jpg">
+</div>
+</section>
+
+<section>
+<h2>What Our Members Say</h2>
+<div class="testimonials">
+<div class="testimonial">⭐️⭐️⭐️⭐️⭐️ Best gym in the area. Trainers are super supportive!</div>
+<div class="testimonial">⭐️⭐️⭐️⭐️⭐️ Lost 8kg in 3 months. Highly recommended!</div>
+<div class="testimonial">⭐️⭐️⭐️⭐️⭐️ Clean equipment and great environment.</div>
+<div class="testimonial">⭐️⭐️⭐️⭐️⭐️ Affordable plans and amazing coaching.</div>
+<div class="testimonial">⭐️⭐️⭐️⭐️⭐️ The motivation here is next level!</div>
+<div class="testimonial">⭐️⭐️⭐️⭐️⭐️ Perfect place for beginners and pros.</div>
+</div>
+</section>
+
+<footer id="contact">
 <h2>Contact Us</h2>
-<p>📞 +91 6309441876</p>
-<a href="https://wa.me/916309441876" class="btn">Chat on WhatsApp</a>
-</section>
-
-<a href="https://wa.me/916309441876" class="whatsapp">WhatsApp</a>
-
-<footer>
-<p>© PowerFit Gym | Built for fitness growth</p>
+<p>+91 6309441976</p>
+<a href="https://wa.me/916309441976" class="btn">Chat on WhatsApp</a>
 </footer>
 
-<script>
-function sendToWhatsApp(){
-let name = document.getElementById("name").value;
-let phone = document.getElementById("phone").value;
-
-let message = `🔥 New Gym Lead:%0A%0A👤 Name: ${name}%0A📞 Phone: ${phone}`;
-
-let whatsappURL = `https://wa.me/916309441876?text=${message}`;
-
-window.open(whatsappURL, "_blank");
-}
-</script>
-
+<a href="https://wa.me/916309441976" class="whatsapp">WhatsApp</a>
 
 </body>
 </html>
